@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:30:16.859550+00:00",
+  "generated_at": "2026-12-04T02:38:51.843243+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -338,8 +338,7 @@
       "stale": false,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com",
-        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
+        "website:https://console.scaleway.com"
       ],
       "snapshot": {
         "type": "免费层",
