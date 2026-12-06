@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:55:47.467564+00:00",
+  "generated_at": "2026-12-06T09:36:35.694142+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -7,7 +7,7 @@
       "once_usd": 63.0,
       "official_sources": 2,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -40,7 +40,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -70,7 +70,7 @@
       "once_usd": 28.0,
       "official_sources": 3,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [
         "website:https://www.trae.cn"
@@ -107,7 +107,7 @@
       "once_usd": 2.2,
       "official_sources": 2,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -139,7 +139,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -173,7 +173,7 @@
       "once_usd": 5.0,
       "official_sources": 2,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -203,7 +203,7 @@
       "once_usd": 1.25,
       "official_sources": 2,
       "third_sources": 1,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -235,7 +235,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -270,7 +270,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [
         "website:https://www.xfyun.cn/doc/spark/HTTP调用文档.html (HTTP NO)"
       ],
@@ -303,7 +303,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -335,7 +335,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [
         "website:https://console.scaleway.com",
@@ -369,7 +369,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -404,7 +404,7 @@
       "once_usd": 200.0,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -438,7 +438,7 @@
       "once_usd": 30.0,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -471,7 +471,7 @@
       "once_usd": 20.0,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [
         "website:https://dashboard.exa.ai (HTTP 429)"
       ],
@@ -506,7 +506,7 @@
       "once_usd": 5.0,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [
         "website:https://console.nscale.com (HTTP 429)"
       ],
@@ -540,7 +540,7 @@
       "once_usd": 2.5,
       "official_sources": 2,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -570,7 +570,7 @@
       "once_usd": 2.08,
       "official_sources": 2,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -602,7 +602,7 @@
       "once_usd": 2.08,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -634,7 +634,7 @@
       "once_usd": 1.0,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -666,7 +666,7 @@
       "once_usd": 1.0,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [
         "docs:https://www.hyperbolic.xyz/pricing (HTTP 404)"
       ],
@@ -700,7 +700,7 @@
       "once_usd": 0.69,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -732,7 +732,7 @@
       "once_usd": 0.5,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -765,7 +765,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -796,7 +796,7 @@
       "once_usd": null,
       "official_sources": 3,
       "third_sources": 1,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -828,7 +828,7 @@
       "once_usd": null,
       "official_sources": 4,
       "third_sources": 1,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -860,7 +860,7 @@
       "once_usd": null,
       "official_sources": 3,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -890,7 +890,7 @@
       "once_usd": null,
       "official_sources": 3,
       "third_sources": 2,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -920,7 +920,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 1,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -950,7 +950,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 1,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -983,7 +983,7 @@
       "once_usd": null,
       "official_sources": 3,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1013,7 +1013,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1045,7 +1045,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1075,7 +1075,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1105,7 +1105,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1135,7 +1135,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1165,7 +1165,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1196,7 +1196,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1226,7 +1226,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1256,7 +1256,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1286,7 +1286,7 @@
       "once_usd": null,
       "official_sources": 2,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1316,7 +1316,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1348,7 +1348,7 @@
       "once_usd": null,
       "official_sources": 0,
       "third_sources": 3,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1380,7 +1380,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [
         "website:https://token.sensenova.cn/ (HTTP 404)"
       ],
@@ -1413,7 +1413,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1443,7 +1443,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1473,7 +1473,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1503,7 +1503,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1535,7 +1535,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1570,7 +1570,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [
         "website:https://www.perplexity.ai"
@@ -1603,7 +1603,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [
         "docs:https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs"
@@ -1638,7 +1638,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1670,7 +1670,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1702,7 +1702,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1732,7 +1732,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1763,7 +1763,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
