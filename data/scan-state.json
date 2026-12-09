@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:31:50.281919+00:00",
+  "generated_at": "2026-12-09T13:52:39.419166+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -1571,10 +1571,10 @@
       "official_sources": 1,
       "third_sources": 0,
       "stale": true,
-      "bad_links": [
-        "website:https://www.perplexity.ai (HTTP NO)"
+      "bad_links": [],
+      "locked": [
+        "website:https://www.perplexity.ai"
       ],
-      "locked": [],
       "snapshot": {
         "type": "免费层",
         "models": [
