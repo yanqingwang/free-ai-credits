@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:05:57.800879+00:00",
+  "generated_at": "2026-12-11T17:17:44.062518+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -338,8 +338,7 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com",
-        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
+        "website:https://console.scaleway.com"
       ],
       "snapshot": {
         "type": "免费层",
@@ -1794,7 +1793,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1829,7 +1828,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [],
       "locked": [],
       "snapshot": {
@@ -1861,7 +1860,7 @@
       "once_usd": null,
       "official_sources": 1,
       "third_sources": 0,
-      "stale": false,
+      "stale": true,
       "bad_links": [
         "website:https://qwenwork.alibaba.com (HTTP NO)",
         "docs:https://qwenwork.alibaba.com (HTTP NO)"
