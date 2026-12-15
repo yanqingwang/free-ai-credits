@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:30:49.597285+00:00",
+  "generated_at": "2026-12-15T20:57:55.043043+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -921,7 +921,9 @@
       "official_sources": 1,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [],
+      "bad_links": [
+        "docs:https://www.volcengine.com/docs/82379/1465347 (HTTP NO)"
+      ],
       "locked": [],
       "snapshot": {
         "type": "一次性赠送",
