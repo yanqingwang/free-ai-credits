@@ -89,21 +89,36 @@ def table(entries: list, lang: str = "zh", removed: list | None = None) -> str:
             quant.append(f"${offer['credits_usd']} {U['usd']}")
         if offer.get("credits_cny"):
             quant.append(f"¥{offer['credits_cny']} {U['cny']}")
-        if offer.get("credits_day"):
-            quant.append(f"{U['claim']} {offer['credits_day']:,} credits/日")
+        # 每日签到：points_daily / credits_day 语义相同（均为签到积分），统一按积分口径显式写明
+        daily_pts = offer.get("points_daily") or offer.get("credits_day")
+        if daily_pts:
+            is_credit = bool(offer.get("credits_day") and not offer.get("points_daily"))
+            if lang == "zh":
+                unit = "点"
+            else:
+                unit = "credits" if is_credit else "pts"
+            approx = "约" if offer.get("daily_points_unofficial") else ""
+            quant.append(f"{U['checkin']} {approx}{daily_pts:,} {unit}{U['pts_d']}")
+        if offer.get("points_weekly"):
+            quant.append(f"{offer['points_weekly']:,} 点/周")
         if offer.get("signup_points"):
             quant.append(f"{U['gift_p']} {offer['signup_points']:,} 点")
+        if offer.get("signup_credits"):
+            quant.append(f"{U['gift_p']} {offer['signup_credits']:,} credits")
         if offer.get("signup_tokens"):
             quant.append(f"{U['gift_tok']} {offer['signup_tokens']:,} tokens")
         if offer.get("checkin_tokens_day"):
             quant.append(f"{U['checkin']} {offer['checkin_tokens_day']:,} tokens/日")
         if offer.get("points_monthly"):
             quant.append(f"{offer['points_monthly']:,} {U['pts_m']}")
-        if offer.get("points_daily"):
-            quant.append(f"{U['checkin']} {offer['points_daily']:,} 点{U['pts_d']}")
         msg = " + ".join(quant)
         if lang == "en":
-            msg = msg.replace("点", "pts")   # 积分单位英文残留清理
+            # 英文表格：清理中文量词与“日”，统一为 /day 口径
+            msg = msg.replace("约", "~").replace("点/周", "pts/week").replace("积分/月", "pts/mo") \
+                     .replace("点", "pts").replace("/日", "/day").replace("日", "/day")
+        else:
+            # 中文表格：积分单位统一为“点”，避免 点/积分/credits 混排
+            msg = msg.replace("credits", "点").replace(" 积分/月", " 点/月")
 
         if lang == "zh":
             msg_zh = msg if msg else ("限速免费（量级未公布）" if typ_zh == "免费层" else typ_zh)
@@ -111,6 +126,11 @@ def table(entries: list, lang: str = "zh", removed: list | None = None) -> str:
         else:
             defq = ("rate-limited free (no published volume)" if typ_zh == "免费层" else typ)
             free = f"{cat} {typ}：{msg if msg else defq}｜{U['model']}：{models}"
+
+        # 签到积分条目必须写明每日积分；缺数据时显式标注待核实，避免出现空的“签到积分：”
+        if typ_zh == "签到积分" and not quant:
+            free = free.replace(f"{typ_zh}：{typ_zh}", f"{typ_zh}：每日积分待核实") if lang == "zh" \
+                else free.replace(f"{typ}：{typ}", f"{typ}：daily points unverified")
 
         def fmt(v, once=False):
             if v is None:

@@ -40,10 +40,14 @@ def valuations(entry: dict) -> dict:
         pm = int(offer.get("points_monthly") or 0)
         pd = int(offer.get("points_daily") or 0)
         cd = int(offer.get("credits_day") or 0)
-        pts = pm + pd * 30 + cd * 30
+        pw = int(offer.get("points_weekly") or 0)
+        # 有周口径时以周为准外推（如 MiniMax 第 4/7 天翻倍），否则按日×30
+        pts = pm + (int(round(pw * 4.345)) if pw else pd * 30 + cd * 30)
         if pts:
-            parts = "+".join(x for x in (p2s(pm) + " 月包" if pm else "", f"{pd}×30 签到" if pd else "",
-                                         f"{cd}×30 日领" if cd else "") if x)
+            parts = "+".join(x for x in (p2s(pm) + " 月包" if pm else "",
+                                         f"{p2s(pw)}×4.345 周签" if pw else "",
+                                         f"{pd}×30 签到" if pd and not pw else "",
+                                         f"{cd}×30 签到" if cd and not pw else "") if x)
             recur.append((pts * float(pv), f"({parts}) × ${pv}/点"))
     if est:
         ctd = int(offer.get("checkin_tokens_day") or 0)

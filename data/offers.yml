@@ -1072,6 +1072,7 @@ offers:
     offer:
       type: 签到积分
       points_daily: 300
+      daily_points_unofficial: true   # 300 为第三方估计，官方未公布 → 渲染时标注“约/未官方”
     restrictions: 每日 points 24h 重置不结转；不可用于前沿模型；官方不公布具体点数
     est_usd_per_mtok: 0.0
     verified: '2026-10-21'
@@ -1198,6 +1199,7 @@ offers:
     offer:
       type: 签到积分
       points_daily: 400
+      points_weekly: 4000      # 第 4/7 天各 1000 点，满周 4000 → 估值按周口径外推，避免低估
     restrictions: check-in 400 点/天，第 4/7 天各 1000 点/天，满周共 4000；积分 30 天有效；限于 MiniMax Code 客户端
     est_usd_per_mtok: 0.3
     verified: '2026-10-21'

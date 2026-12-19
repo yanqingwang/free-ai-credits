@@ -22,9 +22,11 @@
       credits_usd: 5                # 可选（一次性赠金）
       credits_cny: 18               # 可选（人民币券）
       signup_tokens: 20000000       # 可选（注册送 token）
-      checkin_tokens_day: 100       # 可选（每日签到）
-      points_monthly: 500           # 可选（积分制）
-      points_daily: 100             # 可选
+      checkin_tokens_day: 100       # 可选（每日签到送 tokens）
+      points_monthly: 500           # 可选（积分制：月包）
+      points_daily: 100             # 必填（签到积分：每日积分，务必写明数字）
+      points_weekly: 4000           # 可选（周口径实际积分，如第 4/7 天翻倍）
+      daily_points_unofficial: true # 可选（每日积分为第三方估计、官方未公布）
       valid_months: 1               # 试用金摊销月数
       expiry: null                  # 或 "2026-12-31"
     restrictions: <并发/商用/实名/网络等限制>
@@ -39,7 +41,8 @@
 
 - 折算月价值 = 白嫖 tokens 量 × `est_usd_per_mtok`（填官方付费价）；
 - 一次性赠送金：`valid_months` 摊销（默认 1 月，永久额度用 notes 说明）；
-- 签到积分制：`checkin_tokens_day × 30`；纯积分制（单位非 tokens）估值为 0 并解释。
+- 签到积分制：`points_daily × 30`；有 `points_weekly` 时改用 `points_weekly × 4.345`（更接近实际，避免低估）；纯积分制（单位非 tokens）估值为 0 并解释。
+- `type: 签到积分` 的条目必须写明每日积分；官方未公布、仅第三方估计时填 `daily_points_unofficial: true`，渲染为「约 N 点/日」。
 
 ## 信源要求
 
