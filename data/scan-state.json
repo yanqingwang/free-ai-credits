@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:09:42.049960+00:00",
+  "generated_at": "2026-12-20T07:17:53.668995+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -338,8 +338,7 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com",
-        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
+        "website:https://console.scaleway.com"
       ],
       "snapshot": {
         "type": "免费层",
@@ -1608,6 +1607,7 @@
       "stale": true,
       "bad_links": [],
       "locked": [
+        "website:https://poe.com",
         "docs:https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs"
       ],
       "snapshot": {
