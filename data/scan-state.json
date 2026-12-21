@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:17:53.668995+00:00",
+  "generated_at": "2026-12-21T08:01:38.998901+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -338,7 +338,8 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com"
+        "website:https://console.scaleway.com",
+        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
       ],
       "snapshot": {
         "type": "免费层",
@@ -920,9 +921,7 @@
       "official_sources": 1,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [
-        "docs:https://www.volcengine.com/docs/82379/1465347 (HTTP NO)"
-      ],
+      "bad_links": [],
       "locked": [],
       "snapshot": {
         "type": "一次性赠送",
