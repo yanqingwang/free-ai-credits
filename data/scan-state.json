@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:00:09.791601+00:00",
+  "generated_at": "2026-12-25T08:17:22.366887+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -921,9 +921,7 @@
       "official_sources": 1,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [
-        "docs:https://www.volcengine.com/docs/82379/1465347 (HTTP NO)"
-      ],
+      "bad_links": [],
       "locked": [],
       "snapshot": {
         "type": "一次性赠送",
@@ -1608,7 +1606,6 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://poe.com",
         "docs:https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs"
       ],
       "snapshot": {
