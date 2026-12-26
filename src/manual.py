@@ -34,10 +34,10 @@ LEAD = {
 LABEL = {
     "zh": {"referral": "邀请返积分", "offer": "额度（账号实测）", "invite": "我的邀请链接",
            "verify": "可核查页", "evidence": "证据口径", "stale": "链接失效",
-           "unknown": "CI 网络不可达（非死链）"},
+           "unknown": "CI 网络不可达（非死链）", "blocked": "CI 被 WAF 拒（需浏览器）"},
     "en": {"referral": "Referral bonus", "offer": "Grant (account-observed)", "invite": "My invite link",
            "verify": "Verifiable page", "evidence": "Evidence", "stale": "link dead",
-           "unknown": "unreachable from CI (not a dead link)"},
+           "unknown": "unreachable from CI (not a dead link)", "blocked": "refused by WAF from CI (browser OK)"},
 }
 
 
@@ -50,16 +50,17 @@ def load(root: Path) -> list:
 
 
 def probe(items: list, skip: bool) -> dict:
-    """Check verify/invite URLs; attach `_dead` / `_unknown` for the renderer.
+    """Check verify/invite URLs; attach `_dead` / `_blocked` / `_unknown`.
 
-    Only an explicit HTTP >= 400 counts as dead. A timeout or connection error
-    is recorded as `unknown`: the runner sits in a US data centre and several
-    vendors here are CN-hosted, so unreachable from CI is not evidence the
-    page is gone.
+    Mirrors the ranking table's own link semantics: HTTP 403 is *locked* (the
+    page exists but refuses a non-browser client — several CN vendors sit
+    behind a WAF that blocks datacentre IPs), a timeout is *unknown*, and only
+    an explicit other 4xx/5xx is *dead*.
     """
     status = {}
     for it in items:
         dead = []
+        blocked = []
         unknown = []
         if not skip:
             for key in ("verify_url", "invite_url"):
@@ -69,11 +70,15 @@ def probe(items: list, skip: bool) -> dict:
                 code = links.check(u)
                 if code is None:
                     unknown.append(f"{key}:{u} (unreachable from CI)")
+                elif code == 403:
+                    blocked.append(f"{key}:{u} (HTTP 403, needs a browser)")
                 elif code >= 400:
                     dead.append(f"{key}:{u} (HTTP {code})")
         it["_dead"] = dead
+        it["_blocked"] = blocked
         it["_unknown"] = unknown
-        status[it["id"]] = {"dead_links": dead, "unknown_links": unknown, "kind": it.get("kind")}
+        status[it["id"]] = {"dead_links": dead, "blocked_links": blocked,
+                            "unknown_links": unknown, "kind": it.get("kind")}
     return status
 
 
@@ -107,6 +112,8 @@ def section(items: list, generated_on: str, lang: str = "zh") -> str:
             lines.append(f"    - ⚠️ {lab['stale']}: `{d}`")
         for u in it.get("_unknown") or []:
             lines.append(f"    - ℹ️ {lab['unknown']}: `{u}`")
+        for b in it.get("_blocked") or []:
+            lines.append(f"    - ℹ️ {lab['blocked']}: `{b}`")
     return "\n".join(lines)
 
 

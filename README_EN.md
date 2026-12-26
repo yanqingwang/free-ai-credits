@@ -11,13 +11,11 @@ _2026-12-26 · [`data/manual.yml`](data/manual.yml)_
 
 Owner-maintained entries (not scrapeable from public static pages). The daily scan probes every link here and flags dead ones with ⚠️; `data/manual.yml` is the source.
 
-- **商汤小浣熊（办公小浣熊，raccoon）** · Referral bonus ⚠️ link dead
+- **商汤小浣熊（办公小浣熊，raccoon）** · Referral bonus
     - earn **1,500 points** when an invitee signs up, plus **1,500** more once they complete follow-up tasks (official referral page: up to 3,000 credits per successfully invited user)
     - My invite link: [https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5](https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5)
     - Verifiable page: [https://xiaohuanxiong.com/en/events/refer](https://xiaohuanxiong.com/en/events/refer)
     - Evidence: 官方邀请活动页直证「Earn up to 3,000 more credits for each new user you successfully invite / +3000 credits per friend」；1,500 + 1,500 拆分为库主账号页记录
-    - ⚠️ link dead: `verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403)`
-    - ⚠️ link dead: `invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403)`
 - **讯飞 Loomy（loomy.xunfei.cn）** · Grant (account-observed)
     - **12,000 credits on signup (permanent)**, then **2,000 credits per daily check-in**
     - Verifiable page: [https://loomy.xunfei.cn](https://loomy.xunfei.cn)

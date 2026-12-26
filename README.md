@@ -13,13 +13,11 @@ _2026-12-26 · [`data/manual.yml`](data/manual.yml)_
 
 以下条目由库主手工维护（无法从公开静态页抓取）。每次每日扫描会探活其中的链接，失效会在此标 ⚠️；`data/manual.yml` 是唯一数据源。
 
-- **商汤小浣熊（办公小浣熊，raccoon）** · 邀请返积分 ⚠️ 链接失效
+- **商汤小浣熊（办公小浣熊，raccoon）** · 邀请返积分
     - 邀请好友注册你得 **1,500 积分**，对方完成后续任务再得 **1,500 积分**（官方邀请页口径：每位成功邀请最高 +3,000 积分）
     - 我的邀请链接: [https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5](https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5)
     - 可核查页: [https://xiaohuanxiong.com/en/events/refer](https://xiaohuanxiong.com/en/events/refer)
     - 证据口径: 官方邀请活动页直证「Earn up to 3,000 more credits for each new user you successfully invite / +3000 credits per friend」；1,500 + 1,500 拆分为库主账号页记录
-    - ⚠️ 链接失效: `verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403)`
-    - ⚠️ 链接失效: `invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403)`
 - **讯飞 Loomy（loomy.xunfei.cn）** · 额度（账号实测）
     - 注册即得 **12,000 积分（永久有效）**，此后**每日签到 2,000 积分**
     - 可核查页: [https://loomy.xunfei.cn](https://loomy.xunfei.cn)
