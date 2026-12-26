@@ -39,6 +39,21 @@ items:
   invite_url: https://www.workbuddy.cn/events/invitee/?inviteCode=dnsz9y4ep40&fromSource=invite_general
   verify_url: https://www.workbuddy.cn/events/invitee/
   evidence: 浏览器实测邀请页原文：「首次注册，你可得 2000 新人积分」「每位好友最多助力您获得 650 积分」；据此修正排行表原记的「邀请 500/人」
+- id: trae-cn
+  provider: Trae CN（字节，AI IDE 国内版）
+  kind: referral
+  detail_zh: 邀请人：每次有效邀请 **+500 通用积分**，当期年度报告活动**累计封顶 2,500（最多 5 人）**；受邀方：新人欢迎礼三选一（瑞幸 21 元券 / 15 元券 / **500
+    通用积分**），另享新用户 1,500 积分礼包。有效邀请须**经专属链接首次注册并登录 TRAE 桌面端**，老用户不计；积分自发放起 **31 天**有效
+  detail_en: 'Inviter: **+500 general credits per valid invite**, current year-in-review campaign capped
+    at **2,500 total (max 5 invitees)**; invitee picks one welcome gift (Luckin ¥21 / ¥15 voucher or **500
+    credits**) plus the standard 1,500-credit new-user pack. An invite only counts if the invitee registers
+    through the link for the first time AND signs in on the TRAE desktop app; existing accounts do not
+    count; credits expire 31 days after grant'
+  invite_url: https://annual.trae.guru/annual-report/2026?invite_code=DTAW9AX84LZS
+  verify_url: https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-trae
+  evidence: 规则来自官方活动页浏览器实测；邀请入口域名为活动专用微站 `annual.trae.guru`（非 trae.cn），已四重核验归属：① 官方论坛 forum.trae.cn/t/topic/616775
+    直接以「入口：TRAE 2026 年度报告」链接该域；② DNS 走 bytedns3.com（字节 DNS 平台，与 www.trae.cn 同）；③ DigiCert 通配符证书 *.trae.guru，2026-11-19
+    签发早于 12-23 活动；④ 页面机制（年度报告/查看海报/我的邀请/瑞幸咖啡）与 docs.trae.cn 条款逐条吻合。个人奖励查看位置：app 内【用量管理 → 奖励积分 → 邀请奖励】
 - id: loomy-xunfei
   provider: 讯飞 Loomy（loomy.xunfei.cn）
   kind: offer
@@ -54,14 +69,3 @@ items:
   verify_url: https://loomy.xunfei.cn
   evidence: 库主已登录账号页实测（loomy.xunfei.cn/profile/usage 积分明细 9 笔 + 购买积分页）；**未见任何「每日签到 2,000」入口或到账记录**，每日池实测为
     1,000 上限，故此前口述的「注册永久 12,000 + 每日签到 2,000」已按账户证据修正
-- id: referral-backlog
-  provider: 待补邀请链接
-  kind: referral
-  detail_zh: '**Trae CN**：官方邀请活动真实存在，但入口不在定价页——专属邀请链接需在 **TRAE 年度报告**内生成，奖励到账情况在 app 内【用量管理 → 奖励积分 → 邀请奖励】查看；库主尚未取链接。'
-  detail_en: '**Trae CN**: the official referral campaign is real but is not on the pricing page — the
-    personal invite link is generated inside the TRAE year-in-review page, and payouts appear under Usage
-    management → Reward credits → Invite rewards in the app; owner link not captured yet.'
-  invite_url: ''
-  verify_url: https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-trae
-  evidence: 官方活动页浏览器实测：邀请人 500 通用积分/人、当期累计封顶 2,500（最多 5 人）、被邀请人三选一（瑞幸 21 元券 / 15 元券 / 500 通用积分）、积分 31
-    天有效、须首次注册并登录桌面方才算有效邀请

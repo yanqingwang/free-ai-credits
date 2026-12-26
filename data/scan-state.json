@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:54:59.580385+00:00",
+  "generated_at": "2026-12-26T03:16:20.927958+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -68,7 +68,7 @@
       "provider": "Trae CN（字节，AI IDE 国内版）",
       "recurring_usd": 24.5,
       "once_usd": 28.0,
-      "official_sources": 4,
+      "official_sources": 5,
       "third_sources": 2,
       "stale": true,
       "bad_links": [],
@@ -1894,18 +1894,21 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-26T02:54:59.576783+00:00",
+    "generated_at": "2026-12-26T03:16:20.926500+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
-        "blocked_links": [
-          "verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403, needs a browser)",
-          "invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403, needs a browser)"
-        ],
+        "blocked_links": [],
         "unknown_links": [],
         "kind": "referral"
       },
       "workbuddy-cn": {
+        "dead_links": [],
+        "blocked_links": [],
+        "unknown_links": [],
+        "kind": "referral"
+      },
+      "trae-cn": {
         "dead_links": [],
         "blocked_links": [],
         "unknown_links": [],
@@ -1916,12 +1919,6 @@
         "blocked_links": [],
         "unknown_links": [],
         "kind": "offer"
-      },
-      "referral-backlog": {
-        "dead_links": [],
-        "blocked_links": [],
-        "unknown_links": [],
-        "kind": "referral"
       }
     }
   }
