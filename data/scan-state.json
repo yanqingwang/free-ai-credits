@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:44:38.367596+00:00",
+  "generated_at": "2026-12-26T05:02:52.808249+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -29,36 +29,6 @@
         "checkin_tokens_day": null,
         "points_monthly": 500,
         "points_daily": 100,
-        "invite_tokens_monthly": null,
-        "valid_months": null,
-        "expiry": null
-      }
-    },
-    "modal": {
-      "provider": "Modal",
-      "recurring_usd": 30.0,
-      "once_usd": null,
-      "official_sources": 1,
-      "third_sources": 0,
-      "stale": true,
-      "bad_links": [],
-      "locked": [],
-      "snapshot": {
-        "type": "免费层",
-        "models": [
-          "自托管任意开源模型（BYO image，如 vLLM）"
-        ],
-        "credits_usd": null,
-        "credits_cny": null,
-        "credits_day": null,
-        "requests_day": null,
-        "tokens_day": null,
-        "tokens_month": null,
-        "signup_points": null,
-        "signup_tokens": null,
-        "checkin_tokens_day": null,
-        "points_monthly": null,
-        "points_daily": null,
         "invite_tokens_monthly": null,
         "valid_months": null,
         "expiry": null
@@ -101,6 +71,104 @@
         "expiry": null
       }
     },
+    "loomy-xunfei": {
+      "provider": "讯飞 Loomy（loomy.xunfei.cn）",
+      "recurring_usd": 16.5,
+      "once_usd": 1.1,
+      "official_sources": 2,
+      "third_sources": 0,
+      "stale": false,
+      "bad_links": [],
+      "locked": [],
+      "snapshot": {
+        "type": "签到积分",
+        "models": [
+          "账号页未公开模型清单（积分制聚合调用）"
+        ],
+        "credits_usd": null,
+        "credits_cny": null,
+        "credits_day": null,
+        "requests_day": null,
+        "tokens_day": null,
+        "tokens_month": null,
+        "signup_points": 2000,
+        "signup_tokens": null,
+        "checkin_tokens_day": null,
+        "points_monthly": null,
+        "points_daily": 1000,
+        "invite_tokens_monthly": null,
+        "valid_months": null,
+        "expiry": null
+      }
+    },
+    "raccoon-xiaohuanxiong": {
+      "provider": "商汤小浣熊（办公小浣熊，raccoon）",
+      "recurring_usd": null,
+      "once_usd": null,
+      "official_sources": 2,
+      "third_sources": 0,
+      "stale": true,
+      "bad_links": [],
+      "locked": [
+        "website:https://www.xiaohuanxiong.com",
+        "docs:https://www.xiaohuanxiong.com/pricing"
+      ],
+      "snapshot": {
+        "type": "签到积分",
+        "models": [
+          "sn-glm-5-3",
+          "sn-glm-5-3-flash",
+          "sn-deepseek-v4-1-flash-1017",
+          "sn-kimi-k3",
+          "sn-sensenova-6-8-flash",
+          "sn-sensenova-6-8-flash-lite"
+        ],
+        "credits_usd": null,
+        "credits_cny": null,
+        "credits_day": null,
+        "requests_day": null,
+        "tokens_day": null,
+        "tokens_month": null,
+        "signup_points": null,
+        "signup_tokens": null,
+        "checkin_tokens_day": null,
+        "points_monthly": null,
+        "points_daily": 300,
+        "invite_tokens_monthly": null,
+        "valid_months": null,
+        "expiry": null
+      }
+    },
+    "modal": {
+      "provider": "Modal",
+      "recurring_usd": 30.0,
+      "once_usd": null,
+      "official_sources": 1,
+      "third_sources": 0,
+      "stale": true,
+      "bad_links": [],
+      "locked": [],
+      "snapshot": {
+        "type": "免费层",
+        "models": [
+          "自托管任意开源模型（BYO image，如 vLLM）"
+        ],
+        "credits_usd": null,
+        "credits_cny": null,
+        "credits_day": null,
+        "requests_day": null,
+        "tokens_day": null,
+        "tokens_month": null,
+        "signup_points": null,
+        "signup_tokens": null,
+        "checkin_tokens_day": null,
+        "points_monthly": null,
+        "points_daily": null,
+        "invite_tokens_monthly": null,
+        "valid_months": null,
+        "expiry": null
+      }
+    },
     "zhipu-bigmodel": {
       "provider": "智谱 AI BigModel（国内开放平台）",
       "recurring_usd": 22.0,
@@ -129,36 +197,6 @@
         "points_monthly": null,
         "points_daily": null,
         "invite_tokens_monthly": 200000000,
-        "valid_months": null,
-        "expiry": null
-      }
-    },
-    "loomy-xunfei": {
-      "provider": "讯飞 Loomy（loomy.xunfei.cn）",
-      "recurring_usd": 16.5,
-      "once_usd": 1.1,
-      "official_sources": 2,
-      "third_sources": 0,
-      "stale": false,
-      "bad_links": [],
-      "locked": [],
-      "snapshot": {
-        "type": "签到积分",
-        "models": [
-          "账号页未公开模型清单（积分制聚合调用）"
-        ],
-        "credits_usd": null,
-        "credits_cny": null,
-        "credits_day": null,
-        "requests_day": null,
-        "tokens_day": null,
-        "tokens_month": null,
-        "signup_points": 2000,
-        "signup_tokens": null,
-        "checkin_tokens_day": null,
-        "points_monthly": null,
-        "points_daily": 1000,
-        "invite_tokens_monthly": null,
         "valid_months": null,
         "expiry": null
       }
@@ -1818,44 +1856,6 @@
         "expiry": null
       }
     },
-    "raccoon-xiaohuanxiong": {
-      "provider": "商汤小浣熊（办公小浣熊，raccoon）",
-      "recurring_usd": null,
-      "once_usd": null,
-      "official_sources": 2,
-      "third_sources": 0,
-      "stale": true,
-      "bad_links": [],
-      "locked": [
-        "website:https://www.xiaohuanxiong.com",
-        "docs:https://www.xiaohuanxiong.com/pricing"
-      ],
-      "snapshot": {
-        "type": "签到积分",
-        "models": [
-          "sn-glm-5-3",
-          "sn-glm-5-3-flash",
-          "sn-deepseek-v4-1-flash-1017",
-          "sn-kimi-k3",
-          "sn-sensenova-6-8-flash",
-          "sn-sensenova-6-8-flash-lite"
-        ],
-        "credits_usd": null,
-        "credits_cny": null,
-        "credits_day": null,
-        "requests_day": null,
-        "tokens_day": null,
-        "tokens_month": null,
-        "signup_points": null,
-        "signup_tokens": null,
-        "checkin_tokens_day": null,
-        "points_monthly": null,
-        "points_daily": 300,
-        "invite_tokens_monthly": null,
-        "valid_months": null,
-        "expiry": null
-      }
-    },
     "zcode-start-plan": {
       "provider": "ZCode（智谱 GLM Coding，Z.ai 官方 CLI）",
       "recurring_usd": null,
@@ -1924,14 +1924,11 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-26T03:44:38.363633+00:00",
+    "generated_at": "2026-12-26T05:02:52.806841+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
-        "blocked_links": [
-          "verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403, needs a browser)",
-          "invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403, needs a browser)"
-        ],
+        "blocked_links": [],
         "unknown_links": [],
         "kind": "referral"
       },

@@ -58,6 +58,8 @@ def table(entries: list, lang: str = "zh", removed: list | None = None) -> str:
 
         provider = e["provider"]
         link = f"[{provider}]({e.get('website') or ''})" if e.get("website") else f"**{provider}**"
+        if e.get("owner_verified"):
+            link = f"🤝 {link}"        # 表注说明：库主手工核实，置顶展示
 
         country = e.get("country") or ""
         oss = e.get("open_source") or ""
@@ -212,8 +214,10 @@ def inject_readme(readme_path: str, table_text: str, generated_on: str, lang: st
     with open(readme_path, encoding="utf-8") as f:
         md = f.read()
     src = {"zh": data_src_lang(lang), "en": "data/offers.yml"}[lang]
-    caption = {"zh": f"_{generated_on} 自动重建 · 数据定义于 [`data/offers.yml`]({src})_",
-               "en": f"_{generated_on} auto-rebuilt · source of truth in [`data/offers.yml`]({src})_"}[lang]
+    legend = {"zh": " · 🤝 = 库主手工核实（浏览器/登录态账户页直证），此类条目置顶，组内仍按价值排序",
+              "en": " · 🤝 = owner-verified from a browser or logged-in account page; those rows are pinned to the top, still value-ordered inside the group"}[lang]
+    caption = {"zh": f"_{generated_on} 自动重建 · 数据定义于 [`data/offers.yml`]({src})_{legend}",
+               "en": f"_{generated_on} auto-rebuilt · source of truth in [`data/offers.yml`]({src})_{legend}"}[lang]
     block = (
         "<!-- AUTO-TABLE-START -->\n"
         + caption + "\n\n"

@@ -110,9 +110,11 @@ def main() -> None:
         e["_locked"] = locked
         e["_link_bad"] = bool(bad_links)
 
-    # 排序：持续价值优先，其次一次性，无估值限速型随后；信源贫乏条目最后
+    # 排序：库主手工核实过的条目整体前置（🤝 标记，见 README 表注），
+    # 组内仍按持续价值 → 一次性 → 无估值限速型 → 信源强度
     removed = changelog.annotate(entries, previous)
     entries.sort(key=lambda e: (
+        0 if e.get("owner_verified") else 1,
         0 if e["_recur"] or e["_once"] else 1,
         -(e["_recur"] or 0),
         -(e["_once"] or 0),
