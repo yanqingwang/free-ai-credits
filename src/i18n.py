@@ -25,6 +25,8 @@ OSS_EN = {
 }
 
 SIGNUP = {
+    "loomy-xunfei": "Sign up for 2,000 credits; 8 newcomer tasks add 10,000 (12,000 long-term total)",
+
     "groq": "Email/GitHub OAuth signup → API Key at console.groq.com/keys",
     "openrouter": "Email signup, API key right away; no card needed",
     "cerebras": "Email signup at cloud.cerebras.ai → API Key",
@@ -81,6 +83,8 @@ SIGNUP = {
 }
 
 RESTRICTIONS = {
+    "loomy-xunfei": "12,000 long-term credits = 2,000 signup + 10,000 newcomer tasks; separate daily pool measured at 1,000 (999 left today); no check-in entry found, so whether it is manual is unverified; anchor: official top-up 5,000 credits for ¥19.90",
+
     "groq": "Org-level rate caps; 200K tokens/day on main chat models; some models 500K TPD",
     "openrouter": ":free models 20 RPM / 50 RPD; $10 lifetime top-up unlocks 1000 RPD; request-based, token-free",
     "cerebras": "Trial tier: 5 RPM / 30K TPM / 1M tokens per hour & day; $5 one-time credits",
@@ -136,7 +140,16 @@ RESTRICTIONS = {
     "qwenwork-qianwen-office": "Public-cloud free tier quota is not published; enterprise flagship requires a company-owned domain; in-product only, no public API",
 }
 
+# 邀请返积分（英文表格用；中文取 data/offers.yml 的 offer.referral）
+REFERRAL = {
+    "workbuddy-cn": "up to 650 pts/friend; invitee gets 2,000 new-user pts",
+    "trae-cn": "500 pts/friend, 2,500 cap (5 people); invitee picks a ¥21/¥15 Luckin voucher or 500 pts; 31-day validity",
+    "raccoon-xiaohuanxiong": "up to 3,000 pts per invited user; invitee up to 12,000 newcomer pts",
+}
+
 MODELS = {
+    "loomy-xunfei": ["model list not published on the account page (credit-metered aggregate)"],
+
     "groq": ["gpt-oss-120b/20b", "qwen3.6/3.8-27b", "kimi-k2-instruct", "whisper-large-v3 (audio)"],
     "openrouter": ["19+ of :free-suffix text models (deepseek/qwen/llama...) + openrouter/free router"],
     "cerebras": ["Llama 4 Scout/Qwen3 + all models on trial credits"],

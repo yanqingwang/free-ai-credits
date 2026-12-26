@@ -289,6 +289,7 @@ offers:
     region: "中国大陆可直连（手机号/微信注册）"
     signup: "workbuddy.cn / codebuddy.cn 手机号或微信注册；与 CodeBuddy 同账号积分共享"
     models: ["DeepSeek", "GLM", "MiniMax", "混元 Hy（限免）等国内池"]
+    referral: "邀请最高 650/人、受邀注册得 2,000"
     offer:
       type: 签到积分
       points_monthly: 500       # 体验版每月 1 号自动到账 500 积分（当月不结转，官方微博直述）
@@ -370,6 +371,7 @@ offers:
     region: "中国大陆可直连（手机号验证码注册）"
     signup: "trae.cn 手机号注册下载，不支持国际版账号登录"
     models: ["豆包 Seed 系（Seed-Code/2.1-Pro）", "DeepSeek-V4.1", "GLM-5.3", "Kimi-K3", "Qwen3.8", "MiniMax-M3 等国产池"]
+    referral: "邀请 500/人、当期封顶 2,500（5 人）、积分 31 天有效"
     offer:
       type: 签到积分
       points_monthly: 500       # 每月登录赠送 500 通用积分（当月有效）
@@ -1221,6 +1223,7 @@ offers:
     - sn-kimi-k3
     - sn-sensenova-6-8-flash
     - sn-sensenova-6-8-flash-lite
+    referral: "邀请方最高 3,000/人、受邀新人任务最高 12,000"
     offer:
       type: 签到积分
       points_daily: 300
@@ -1229,6 +1232,26 @@ offers:
     verified: '2026-10-26'
     confidence: high
     notes: "官方定价页直证：免费版 300 积分/日仅限标准模型；账户实际显示 Free 6600 Credits 为一次性活动赠送总额（非月度额度，当前已用 4/6600），magpie 插件 @magpie-community/opencode-raccoon-auth 已接入其模型与每日签到；11 个模型含 GLM-5.3 / DeepSeek-V4.1-Flash / Kimi-K3 / SenseNova-6.8-Flash 系；与 sensenova-token-plan（日日新开放平台）是两套独立体系，勿合并计；邀请返积分：受邀者注册得 1,500、完成后续任务再 1,500（官方邀请页每位成功邀请最高 +3,000），库主邀请链接见 README 顶部手工补充段落"
+  - id: loomy-xunfei
+    country: 中国
+    open_source: 闭源
+    provider: 讯飞 Loomy（loomy.xunfei.cn）
+    website: https://loomy.xunfei.cn
+    docs: https://loomy.xunfei.cn/profile/usage
+    region: 中国大陆（手机号/讯飞账号注册，网页 + 桌面端）
+    signup: 注册得 2,000 积分，完成 8 项新手任务再得 10,000（长期积分合计 12,000）
+    models:
+    - 账号页未公开模型清单（积分制聚合调用）
+    offer:
+      type: 签到积分
+      points_daily: 1000
+      signup_points: 2000
+    point_value_usd: 0.00055
+    restrictions: "长期积分 12,000 = 注册 2,000 + 新手任务 10,000（发消息 500、远程控制 1,000、定时任务 1,000、选技能 1,000、建搭子 1,500、装技能 1,500、生成 PPT 1,500、分享搭子 2,000）；另有每日积分池，账号页实测上限 1,000（今日可用 999）；积分是否需手动签到未核实，站内未见签到入口；官方加油包 5,000 积分 ¥19.90 为点值锚"
+    est_usd_per_mtok: 0
+    verified: '2026-12-26'
+    confidence: medium
+    notes: "数字来自库主已登录账号页实测（/profile/usage 积分明细 9 笔 + /profile/points 加油包定价）；官网为前端渲染页，静态 HTML 不含额度数字，故 confidence 记 medium 而非 high；此前口述的『注册永久 12,000 + 每日签到 2,000』已按账户证据修正为注册 2,000 + 任务 10,000 + 每日池 1,000"
   - id: zcode-start-plan
     country: 中国
     open_source: 部分开源

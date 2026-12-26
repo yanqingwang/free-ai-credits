@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:18:34.854450+00:00",
+  "generated_at": "2026-12-26T03:42:13.674001+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -129,6 +129,36 @@
         "points_monthly": null,
         "points_daily": null,
         "invite_tokens_monthly": 200000000,
+        "valid_months": null,
+        "expiry": null
+      }
+    },
+    "loomy-xunfei": {
+      "provider": "讯飞 Loomy（loomy.xunfei.cn）",
+      "recurring_usd": 16.5,
+      "once_usd": 1.1,
+      "official_sources": 2,
+      "third_sources": 0,
+      "stale": false,
+      "bad_links": [],
+      "locked": [],
+      "snapshot": {
+        "type": "签到积分",
+        "models": [
+          "账号页未公开模型清单（积分制聚合调用）"
+        ],
+        "credits_usd": null,
+        "credits_cny": null,
+        "credits_day": null,
+        "requests_day": null,
+        "tokens_day": null,
+        "tokens_month": null,
+        "signup_points": 2000,
+        "signup_tokens": null,
+        "checkin_tokens_day": null,
+        "points_monthly": null,
+        "points_daily": 1000,
+        "invite_tokens_monthly": null,
         "valid_months": null,
         "expiry": null
       }
@@ -1893,14 +1923,11 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-26T03:18:34.850856+00:00",
+    "generated_at": "2026-12-26T03:42:13.672034+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
-        "blocked_links": [
-          "verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403, needs a browser)",
-          "invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403, needs a browser)"
-        ],
+        "blocked_links": [],
         "unknown_links": [],
         "kind": "referral"
       },

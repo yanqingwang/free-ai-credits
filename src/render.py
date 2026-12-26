@@ -24,10 +24,10 @@ L = {
 def _units(lang: str) -> dict:
     zh = {"req": "请求/日", "tok_d": "tokens/日", "tok_m": "tokens/月", "usd": "赠金", "cny": "券",
           "claim": "领", "gift": "注册赠", "gift_p": "注册赠", "gift_tok": "注册赠", "checkin": "签到",
-          "pts_m": "积分/月", "pts_d": "/日", "per": "积分", "model": "模型"}
+          "pts_m": "积分/月", "pts_d": "/日", "per": "积分", "model": "模型", "referral": "邀请"}
     en = {"req": "req/day", "tok_d": "tokens/day", "tok_m": "tokens/mo", "usd": "credit", "cny": "voucher",
           "claim": "claim", "gift": "signup gift", "gift_p": "signup gift", "gift_tok": "signup gift", "checkin": "check-in",
-          "pts_m": "pts/mo", "pts_d": "/day", "per": "pts", "model": "models"}
+          "pts_m": "pts/mo", "pts_d": "/day", "per": "pts", "model": "models", "referral": "referral"}
     return zh if lang == "zh" else en
 
 
@@ -126,6 +126,12 @@ def table(entries: list, lang: str = "zh", removed: list | None = None) -> str:
         else:
             defq = ("rate-limited free (no published volume)" if typ_zh == "免费层" else typ)
             free = f"{cat} {typ}：{msg if msg else defq}｜{U['model']}：{models}"
+
+        # 邀请返积分单列成字段：restrictions 单元格只展示前 89 字符，
+        # 写在里面的邀请条款经常被截掉。
+        ref = i18n.REFERRAL.get(e["id"], "") if lang == "en" else (e.get("referral") or offer.get("referral") or "")
+        if ref:
+            free += f"｜🎁 {U['referral']}：{ref}"
 
         # 签到积分条目必须写明每日积分；缺数据时显式标注待核实，避免出现空的“签到积分：”
         if typ_zh == "签到积分" and not quant:

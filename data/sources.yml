@@ -342,3 +342,8 @@ qwenwork-qianwen-office:
   official:
     - https://qwenwork.alibaba.com
   third_party: []
+loomy-xunfei:
+  official:
+    - https://loomy.xunfei.cn/profile/usage
+    - https://loomy.xunfei.cn/profile/points
+  third_party: []
