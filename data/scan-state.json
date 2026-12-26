@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:17:22.366887+00:00",
+  "generated_at": "2026-12-26T02:33:20.940273+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -1792,7 +1792,7 @@
       "provider": "商汤小浣熊（办公小浣熊，raccoon）",
       "recurring_usd": null,
       "once_usd": null,
-      "official_sources": 1,
+      "official_sources": 2,
       "third_sources": 0,
       "stale": true,
       "bad_links": [],
@@ -1890,6 +1890,29 @@
         "invite_tokens_monthly": null,
         "valid_months": null,
         "expiry": null
+      }
+    }
+  },
+  "manual": {
+    "generated_at": "2026-12-26T02:33:20.936768+00:00",
+    "items": {
+      "raccoon-xiaohuanxiong": {
+        "dead_links": [
+          "verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403)",
+          "invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403)"
+        ],
+        "unknown_links": [],
+        "kind": "referral"
+      },
+      "loomy-xunfei": {
+        "dead_links": [],
+        "unknown_links": [],
+        "kind": "offer"
+      },
+      "referral-backlog": {
+        "dead_links": [],
+        "unknown_links": [],
+        "kind": "referral"
       }
     }
   }
