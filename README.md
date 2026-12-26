@@ -6,6 +6,27 @@
 
 **Language / 语言切换：[中文](README.md)（本页） · [English](README_EN.md)**
 
+<!-- MANUAL-START -->
+## 🤝 手工补充：邀请返积分与账号实测额度
+
+_2026-12-26 · [`data/manual.yml`](data/manual.yml)_
+
+以下条目由库主手工维护（无法从公开静态页抓取）。每次每日扫描会探活其中的链接，失效会在此标 ⚠️；`data/manual.yml` 是唯一数据源。
+
+- **商汤小浣熊（办公小浣熊，raccoon）** · 邀请返积分
+    - 邀请好友注册你得 **1,500 积分**，对方完成后续任务再得 **1,500 积分**（官方邀请页口径：每位成功邀请最高 +3,000 积分）
+    - 我的邀请链接: [https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5](https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5)
+    - 可核查页: [https://xiaohuanxiong.com/en/events/refer](https://xiaohuanxiong.com/en/events/refer)
+    - 证据口径: 官方邀请活动页直证「Earn up to 3,000 more credits for each new user you successfully invite / +3000 credits per friend」；1,500 + 1,500 拆分为库主账号页记录
+- **讯飞 Loomy（loomy.xunfei.cn）** · 额度（账号实测）
+    - 注册即得 **12,000 积分（永久有效）**，此后**每日签到 2,000 积分**
+    - 可核查页: [https://loomy.xunfei.cn](https://loomy.xunfei.cn)
+    - 证据口径: 数字来自库主账号页（loomy.xunfei.cn/profile/usage）实测；官网为前端渲染页，静态 HTML 未公开额度数字，故积分单价暂不折算
+- **待补邀请链接** · 邀请返积分
+    - 以下条目官方已有邀请奖励，尚未填入库主邀请链接：智谱 BigModel、硅基流动、腾讯 WorkBuddy（500 积分/人）、Trae CN（双方各 500 积分）、小米 MiMo（双方各 ¥10）、Novita AI（双向各 $10）
+    - 证据口径: 见各条目 restrictions 列
+<!-- MANUAL-END -->
+
 ## 🏆 免费 Token 排行（折算月价值）
 
 <!-- AUTO-TABLE-START -->

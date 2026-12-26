@@ -15,7 +15,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
 import yaml                                  # noqa: E402
-from src import changelog, links             # noqa: E402
+from src import changelog, links, manual     # noqa: E402
 from src.valuecalc import valuations, staleness  # noqa: E402
 from src.render import table, inject_readme, report as render_report  # noqa: E402
 
@@ -122,6 +122,7 @@ def main() -> None:
     today = dt.date.today().isoformat()
     inject_readme(str(REPO_ROOT / "README.md"), table(entries, "zh", removed), today, "zh")
     inject_readme(str(REPO_ROOT / "README_EN.md"), table(entries, "en", removed), today, "en")
+    manual_state = manual.render(REPO_ROOT, today, args.skip_links)
 
     rep_dir = REPO_ROOT / "reports"
     rep_dir.mkdir(exist_ok=True)
@@ -143,6 +144,7 @@ def main() -> None:
             "stale": e["_stale"], "bad_links": e["_bad_links"], "locked": e["_locked"],
             "snapshot": changelog.snapshot(e),
         } for e in entries},
+        "manual": manual_state,
     }
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -150,6 +152,10 @@ def main() -> None:
     for e in entries:
         flag = "🚫" if e["_link_bad"] else ("⚠️stale" if e["_stale"] else "✅")
         print(f"[{e['id']}] {flag} recur={e['_recur']} once={e['_once']} bad={len(e['_bad_links'])}/locked={len(e.get('_locked', []))}", file=sys.stderr)
+
+    for iid, st in (manual_state.get("items") or {}).items():
+        dead = st.get("dead_links") or []
+        print(f"[manual:{iid}] {'🚫' if dead else '✅'} {st.get('kind')}", file=sys.stderr)
 
 
 if __name__ == "__main__":

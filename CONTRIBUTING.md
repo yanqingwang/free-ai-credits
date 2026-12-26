@@ -53,3 +53,12 @@
 ## 冲突怎么办
 
 如果你发现表格里某行已过期（比如 Cerebras 的 Free Trial 政策），直接改 `data/offers.yml` 对应字段 + 更新 `verified`，PR 标题写 `[update] <id>`。
+
+## 手工补充段落（`data/manual.yml`）
+
+有些信息抓不到公开静态页：**库主自己的邀请链接**、只有登录后在账号页才看得到的额度数字。这类内容不进 `data/offers.yml`（避免和自动核查口径混在一起），而是写进 `data/manual.yml`，渲染到中英 README 顶部的「手工补充」段落。
+
+- 每条填 `provider / kind / detail_zh / detail_en / invite_url / verify_url / evidence`；`kind` 取 `referral`（邀请返积分）或 `offer`（额度事实）。
+- **必须写清证据口径**：官方页直证就写官方页原文要点；账号页实测就标「账号实测」，并且**不要**为它折算美元价值。
+- 每日扫描同样会探活 `verify_url` / `invite_url`，失效条目在段落里标 ⚠️，状态记入 `data/scan-state.json` 的 `manual` 段；改完直接提 PR，无需手动改 README（`<!-- MANUAL-START/END -->` 之间由 `src/manual.py` 生成）。
+- 若某厂商的邀请规则本身是公开可查的，顺手补进该条目的 `restrictions`（简短，89 字符内可见）并把邀请页加到 `data/sources.yml` 的 `official`，这样排行表的「官方信源」列会直接带上链接。

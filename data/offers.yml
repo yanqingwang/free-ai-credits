@@ -1228,7 +1228,7 @@ offers:
     est_usd_per_mtok: 0
     verified: '2026-10-26'
     confidence: high
-    notes: "官方定价页直证：免费版 300 积分/日仅限标准模型；账户实际显示 Free 6600 Credits 为一次性活动赠送总额（非月度额度，当前已用 4/6600），magpie 插件 @magpie-community/opencode-raccoon-auth 已接入其模型与每日签到；11 个模型含 GLM-5.3 / DeepSeek-V4.1-Flash / Kimi-K3 / SenseNova-6.8-Flash 系；与 sensenova-token-plan（日日新开放平台）是两套独立体系，勿合并计"
+    notes: "官方定价页直证：免费版 300 积分/日仅限标准模型；账户实际显示 Free 6600 Credits 为一次性活动赠送总额（非月度额度，当前已用 4/6600），magpie 插件 @magpie-community/opencode-raccoon-auth 已接入其模型与每日签到；11 个模型含 GLM-5.3 / DeepSeek-V4.1-Flash / Kimi-K3 / SenseNova-6.8-Flash 系；与 sensenova-token-plan（日日新开放平台）是两套独立体系，勿合并计；邀请返积分：受邀者注册得 1,500、完成后续任务再 1,500（官方邀请页每位成功邀请最高 +3,000），库主邀请链接见 README 顶部手工补充段落"
   - id: zcode-start-plan
     country: 中国
     open_source: 部分开源

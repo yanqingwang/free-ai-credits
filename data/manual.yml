@@ -1,0 +1,48 @@
+# 手工补充信息（库主提供，非自动扫描产出）
+#
+# 用途：邀请返积分链接、账号页实测到的额度数字——这类信息无法从公开静态页抓取，
+# 因此不进 data/offers.yml 的自动排行表，而是渲染到 README 顶部的「手工补充」段落
+# （<!-- MANUAL-START/END --> 之间）。
+#
+# 每日扫描（src/main.py → src/manual.py）会探活每条的 verify_url / invite_url，
+# 状态写入 data/scan-state.json 的 manual 段；链接失效会在段落里标 ⚠️。
+#
+# 字段：
+#   id / provider   条目号与厂商
+#   kind            referral（邀请返积分）| offer（额度事实）
+#   detail_zh/_en   中英描述；数字若来自账号页需写明「账号实测」
+#   invite_url      库主邀请链接（可空，待补）
+#   verify_url      可公开核查的官方页面（每日探活目标）
+#   evidence        证据口径（官方页直证 / 账号实测待官方页核实）
+
+updated: '2026-12-19'
+items:
+- id: raccoon-xiaohuanxiong
+  provider: 商汤小浣熊（办公小浣熊，raccoon）
+  kind: referral
+  detail_zh: 邀请好友注册你得 **1,500 积分**，对方完成后续任务再得 **1,500 积分**（官方邀请页口径：每位成功邀请最高 +3,000 积分）
+  detail_en: 'earn **1,500 points** when an invitee signs up, plus **1,500** more once they complete follow-up
+    tasks (official referral page: up to 3,000 credits per successfully invited user)'
+  invite_url: https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5
+  verify_url: https://xiaohuanxiong.com/en/events/refer
+  evidence: 官方邀请活动页直证「Earn up to 3,000 more credits for each new user you successfully invite / +3000
+    credits per friend」；1,500 + 1,500 拆分为库主账号页记录
+- id: loomy-xunfei
+  provider: 讯飞 Loomy（loomy.xunfei.cn）
+  kind: offer
+  detail_zh: 注册即得 **12,000 积分（永久有效）**，此后**每日签到 2,000 积分**
+  detail_en: '**12,000 credits on signup (permanent)**, then **2,000 credits per daily check-in**'
+  invite_url: ''
+  verify_url: https://loomy.xunfei.cn
+  evidence: 数字来自库主账号页（loomy.xunfei.cn/profile/usage）实测；官网为前端渲染页，静态 HTML 未公开额度数字，故积分单价暂不折算
+- id: referral-backlog
+  provider: 待补邀请链接
+  kind: referral
+  detail_zh: 以下条目官方已有邀请奖励，尚未填入库主邀请链接：智谱 BigModel、硅基流动、腾讯 WorkBuddy（500 积分/人）、Trae CN（双方各 500 积分）、小米 MiMo（双方各
+    ¥10）、Novita AI（双向各 $10）
+  detail_en: 'Entries with a known referral bonus still missing the owner''s invite link: Zhipu BigModel,
+    SiliconFlow, Tencent WorkBuddy (500 pts/invite), Trae CN (500 pts both sides), Xiaomi MiMo (¥10 both
+    sides), Novita AI ($10 both sides)'
+  invite_url: ''
+  verify_url: ''
+  evidence: 见各条目 restrictions 列
