@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:02:52.808249+00:00",
+  "generated_at": "2026-12-26T05:05:32.736991+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -406,8 +406,7 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com",
-        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
+        "website:https://console.scaleway.com"
       ],
       "snapshot": {
         "type": "免费层",
@@ -989,7 +988,9 @@
       "official_sources": 1,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [],
+      "bad_links": [
+        "docs:https://www.volcengine.com/docs/82379/1465347 (HTTP NO)"
+      ],
       "locked": [],
       "snapshot": {
         "type": "一次性赠送",
@@ -1450,7 +1451,7 @@
       "third_sources": 0,
       "stale": true,
       "bad_links": [
-        "website:https://token.sensenova.cn/ (HTTP 404)"
+        "website:https://token.sensenova.cn/ (HTTP NO)"
       ],
       "locked": [],
       "snapshot": {
@@ -1924,11 +1925,14 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-26T05:02:52.806841+00:00",
+    "generated_at": "2026-12-26T05:05:32.731697+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
-        "blocked_links": [],
+        "blocked_links": [
+          "verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403, needs a browser)",
+          "invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403, needs a browser)"
+        ],
         "unknown_links": [],
         "kind": "referral"
       },
