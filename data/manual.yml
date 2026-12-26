@@ -57,10 +57,11 @@ items:
 - id: referral-backlog
   provider: 待补邀请链接
   kind: referral
-  detail_zh: 以下条目官方已有邀请奖励，尚未填入库主邀请链接：智谱 BigModel、硅基流动、Trae CN（双方各 500 积分）、小米 MiMo（双方各 ¥10）、Novita AI（双向各
-    $10）
-  detail_en: 'Entries with a known referral bonus still missing the owner''s invite link: Zhipu BigModel,
-    SiliconFlow, Trae CN (500 pts both sides), Xiaomi MiMo (¥10 both sides), Novita AI ($10 both sides)'
+  detail_zh: '**Trae CN**：官方邀请活动真实存在，但入口不在定价页——专属邀请链接需在 **TRAE 年度报告**内生成，奖励到账情况在 app 内【用量管理 → 奖励积分 → 邀请奖励】查看；库主尚未取链接。'
+  detail_en: '**Trae CN**: the official referral campaign is real but is not on the pricing page — the
+    personal invite link is generated inside the TRAE year-in-review page, and payouts appear under Usage
+    management → Reward credits → Invite rewards in the app; owner link not captured yet.'
   invite_url: ''
-  verify_url: ''
-  evidence: 见各条目 restrictions 列
+  verify_url: https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-trae
+  evidence: 官方活动页浏览器实测：邀请人 500 通用积分/人、当期累计封顶 2,500（最多 5 人）、被邀请人三选一（瑞幸 21 元券 / 15 元券 / 500 通用积分）、积分 31
+    天有效、须首次注册并登录桌面方才算有效邀请
