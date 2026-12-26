@@ -33,9 +33,11 @@ LEAD = {
 }
 LABEL = {
     "zh": {"referral": "邀请返积分", "offer": "额度（账号实测）", "invite": "我的邀请链接",
-           "verify": "可核查页", "evidence": "证据口径", "stale": "链接失效"},
+           "verify": "可核查页", "evidence": "证据口径", "stale": "链接失效",
+           "unknown": "CI 网络不可达（非死链）"},
     "en": {"referral": "Referral bonus", "offer": "Grant (account-observed)", "invite": "My invite link",
-           "verify": "Verifiable page", "evidence": "Evidence", "stale": "link dead"},
+           "verify": "Verifiable page", "evidence": "Evidence", "stale": "link dead",
+           "unknown": "unreachable from CI (not a dead link)"},
 }
 
 
@@ -48,20 +50,30 @@ def load(root: Path) -> list:
 
 
 def probe(items: list, skip: bool) -> dict:
-    """Check verify/invite URLs; attach `_dead` so the renderer can flag them."""
+    """Check verify/invite URLs; attach `_dead` / `_unknown` for the renderer.
+
+    Only an explicit HTTP >= 400 counts as dead. A timeout or connection error
+    is recorded as `unknown`: the runner sits in a US data centre and several
+    vendors here are CN-hosted, so unreachable from CI is not evidence the
+    page is gone.
+    """
     status = {}
     for it in items:
         dead = []
+        unknown = []
         if not skip:
             for key in ("verify_url", "invite_url"):
                 u = it.get(key) or ""
                 if not u.startswith("http"):
                     continue
                 code = links.check(u)
-                if code is None or code >= 400:
+                if code is None:
+                    unknown.append(f"{key}:{u} (unreachable from CI)")
+                elif code >= 400:
                     dead.append(f"{key}:{u} (HTTP {code})")
         it["_dead"] = dead
-        status[it["id"]] = {"dead_links": dead, "kind": it.get("kind")}
+        it["_unknown"] = unknown
+        status[it["id"]] = {"dead_links": dead, "unknown_links": unknown, "kind": it.get("kind")}
     return status
 
 
@@ -93,6 +105,8 @@ def section(items: list, generated_on: str, lang: str = "zh") -> str:
             lines.append(f"    - {lab['evidence']}: {ev}")
         for d in it.get("_dead") or []:
             lines.append(f"    - ⚠️ {lab['stale']}: `{d}`")
+        for u in it.get("_unknown") or []:
+            lines.append(f"    - ℹ️ {lab['unknown']}: `{u}`")
     return "\n".join(lines)
 
 
