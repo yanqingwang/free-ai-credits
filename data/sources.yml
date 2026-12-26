@@ -97,6 +97,7 @@ workbuddy-intl:
 workbuddy-cn:
   official:
     - https://www.workbuddy.cn/docs/workbuddy/Pricing
+    - https://www.workbuddy.cn/events/invitee/
     - https://cloud.tencent.com/document/product/1749/126592
   third_party:
     - https://developer.cloud.tencent.com/article/2758098

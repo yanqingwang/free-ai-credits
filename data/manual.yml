@@ -15,34 +15,52 @@
 #   verify_url      可公开核查的官方页面（每日探活目标）
 #   evidence        证据口径（官方页直证 / 账号实测待官方页核实）
 
-updated: '2026-12-19'
+updated: '2026-12-26'
 items:
 - id: raccoon-xiaohuanxiong
   provider: 商汤小浣熊（办公小浣熊，raccoon）
   kind: referral
-  detail_zh: 邀请好友注册你得 **1,500 积分**，对方完成后续任务再得 **1,500 积分**（官方邀请页口径：每位成功邀请最高 +3,000 积分）
-  detail_en: 'earn **1,500 points** when an invitee signs up, plus **1,500** more once they complete follow-up
-    tasks (official referral page: up to 3,000 credits per successfully invited user)'
+  detail_zh: 邀请方：每成功邀请 1 人最高 **+3,000 积分**（库主账号口径拆分为受邀者注册得 1,500、其完成后续任务再得 1,500）。受邀方：新人任务最高 **+12,000
+    积分**（注册 3,000 + 首次登录桌面端 3,000 + 首次登录移动端 3,000）
+  detail_en: 'Inviter: up to **+3,000 credits per successfully invited user** (owner account breaks it
+    into 1,500 when the invitee signs up and 1,500 once they finish follow-up tasks). Invitee: up to **+12,000
+    newcomer credits** (3,000 signup + 3,000 first desktop sign-in + 3,000 first mobile sign-in)'
   invite_url: https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5
   verify_url: https://xiaohuanxiong.com/en/events/refer
-  evidence: 官方邀请活动页直证「Earn up to 3,000 more credits for each new user you successfully invite / +3000
-    credits per friend」；1,500 + 1,500 拆分为库主账号页记录
+  evidence: 浏览器实测官方邀请页（curl 被 WAF 拦为 403）：「Earn up to 3,000 more credits for each new user you successfully
+    invite / +3000 credits / friend」与「Complete newcomer tasks to earn up to 12,000 credits」均为页面原文；1,500
+    + 1,500 拆分来自库主账号记录
+- id: workbuddy-cn
+  provider: 腾讯 WorkBuddy（workbuddy.cn）
+  kind: referral
+  detail_zh: 邀请方：**每位好友最多助力 +650 积分**；受邀方：**首次注册得 2,000 新人积分**。官方提示不能使用自己的邀请码
+  detail_en: 'Inviter: **up to 650 credits per invited friend**; invitee: **2,000 new-user credits on
+    first signup**. The official page states you cannot use your own invite code'
+  invite_url: https://www.workbuddy.cn/events/invitee/?inviteCode=dnsz9y4ep40&fromSource=invite_general
+  verify_url: https://www.workbuddy.cn/events/invitee/
+  evidence: 浏览器实测邀请页原文：「首次注册，你可得 2000 新人积分」「每位好友最多助力您获得 650 积分」；据此修正排行表原记的「邀请 500/人」
 - id: loomy-xunfei
   provider: 讯飞 Loomy（loomy.xunfei.cn）
   kind: offer
-  detail_zh: 注册即得 **12,000 积分（永久有效）**，此后**每日签到 2,000 积分**
-  detail_en: '**12,000 credits on signup (permanent)**, then **2,000 credits per daily check-in**'
+  detail_zh: '**长期积分 12,000 = 注册奖励 2,000 + 新手任务 10,000**（8 项：发消息 500、配置远程控制 1,000、设置定时任务 1,000、选择技能并发送
+    1,000、创建第一个搭子 1,500、技能广场安装技能 1,500、生成 PPT 1,500、分享搭子 2,000）；另有**每日积分池**（账号页「今日可用积分」实测 999/1,000）；点值锚：官方加油包
+    5,000 积分 ¥19.90 → ¥0.00398/积分'
+  detail_en: '**12,000 long-term credits = 2,000 signup reward + 10,000 newcomer tasks** (8 tasks: first
+    message 500, remote control 1,000, scheduled task 1,000, pick a skill & send 1,000, first partner
+    1,500, install a skill 1,500, generate PPT 1,500, share partner 2,000); plus a **daily pool** (account
+    page showed 999 of 1,000 available today); price anchor: official top-up 5,000 credits for ¥19.90
+    → ¥0.00398/credit'
   invite_url: ''
   verify_url: https://loomy.xunfei.cn
-  evidence: 数字来自库主账号页（loomy.xunfei.cn/profile/usage）实测；官网为前端渲染页，静态 HTML 未公开额度数字，故积分单价暂不折算
+  evidence: 库主已登录账号页实测（loomy.xunfei.cn/profile/usage 积分明细 9 笔 + 购买积分页）；**未见任何「每日签到 2,000」入口或到账记录**，每日池实测为
+    1,000 上限，故此前口述的「注册永久 12,000 + 每日签到 2,000」已按账户证据修正
 - id: referral-backlog
   provider: 待补邀请链接
   kind: referral
-  detail_zh: 以下条目官方已有邀请奖励，尚未填入库主邀请链接：智谱 BigModel、硅基流动、腾讯 WorkBuddy（500 积分/人）、Trae CN（双方各 500 积分）、小米 MiMo（双方各
-    ¥10）、Novita AI（双向各 $10）
+  detail_zh: 以下条目官方已有邀请奖励，尚未填入库主邀请链接：智谱 BigModel、硅基流动、Trae CN（双方各 500 积分）、小米 MiMo（双方各 ¥10）、Novita AI（双向各
+    $10）
   detail_en: 'Entries with a known referral bonus still missing the owner''s invite link: Zhipu BigModel,
-    SiliconFlow, Tencent WorkBuddy (500 pts/invite), Trae CN (500 pts both sides), Xiaomi MiMo (¥10 both
-    sides), Novita AI ($10 both sides)'
+    SiliconFlow, Trae CN (500 pts both sides), Xiaomi MiMo (¥10 both sides), Novita AI ($10 both sides)'
   invite_url: ''
   verify_url: ''
   evidence: 见各条目 restrictions 列

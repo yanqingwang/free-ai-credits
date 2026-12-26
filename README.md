@@ -14,18 +14,21 @@ _2026-12-26 · [`data/manual.yml`](data/manual.yml)_
 以下条目由库主手工维护（无法从公开静态页抓取）。每次每日扫描会探活其中的链接，失效会在此标 ⚠️；`data/manual.yml` 是唯一数据源。
 
 - **商汤小浣熊（办公小浣熊，raccoon）** · 邀请返积分
-    - 邀请好友注册你得 **1,500 积分**，对方完成后续任务再得 **1,500 积分**（官方邀请页口径：每位成功邀请最高 +3,000 积分）
+    - 邀请方：每成功邀请 1 人最高 **+3,000 积分**（库主账号口径拆分为受邀者注册得 1,500、其完成后续任务再得 1,500）。受邀方：新人任务最高 **+12,000 积分**（注册 3,000 + 首次登录桌面端 3,000 + 首次登录移动端 3,000）
     - 我的邀请链接: [https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5](https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5)
     - 可核查页: [https://xiaohuanxiong.com/en/events/refer](https://xiaohuanxiong.com/en/events/refer)
-    - 证据口径: 官方邀请活动页直证「Earn up to 3,000 more credits for each new user you successfully invite / +3000 credits per friend」；1,500 + 1,500 拆分为库主账号页记录
-    - ℹ️ CI 被 WAF 拒（需浏览器）: `verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403, needs a browser)`
-    - ℹ️ CI 被 WAF 拒（需浏览器）: `invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403, needs a browser)`
+    - 证据口径: 浏览器实测官方邀请页（curl 被 WAF 拦为 403）：「Earn up to 3,000 more credits for each new user you successfully invite / +3000 credits / friend」与「Complete newcomer tasks to earn up to 12,000 credits」均为页面原文；1,500 + 1,500 拆分来自库主账号记录
+- **腾讯 WorkBuddy（workbuddy.cn）** · 邀请返积分
+    - 邀请方：**每位好友最多助力 +650 积分**；受邀方：**首次注册得 2,000 新人积分**。官方提示不能使用自己的邀请码
+    - 我的邀请链接: [https://www.workbuddy.cn/events/invitee/?inviteCode=dnsz9y4ep40&fromSource=invite_general](https://www.workbuddy.cn/events/invitee/?inviteCode=dnsz9y4ep40&fromSource=invite_general)
+    - 可核查页: [https://www.workbuddy.cn/events/invitee/](https://www.workbuddy.cn/events/invitee/)
+    - 证据口径: 浏览器实测邀请页原文：「首次注册，你可得 2000 新人积分」「每位好友最多助力您获得 650 积分」；据此修正排行表原记的「邀请 500/人」
 - **讯飞 Loomy（loomy.xunfei.cn）** · 额度（账号实测）
-    - 注册即得 **12,000 积分（永久有效）**，此后**每日签到 2,000 积分**
+    - **长期积分 12,000 = 注册奖励 2,000 + 新手任务 10,000**（8 项：发消息 500、配置远程控制 1,000、设置定时任务 1,000、选择技能并发送 1,000、创建第一个搭子 1,500、技能广场安装技能 1,500、生成 PPT 1,500、分享搭子 2,000）；另有**每日积分池**（账号页「今日可用积分」实测 999/1,000）；点值锚：官方加油包 5,000 积分 ¥19.90 → ¥0.00398/积分
     - 可核查页: [https://loomy.xunfei.cn](https://loomy.xunfei.cn)
-    - 证据口径: 数字来自库主账号页（loomy.xunfei.cn/profile/usage）实测；官网为前端渲染页，静态 HTML 未公开额度数字，故积分单价暂不折算
+    - 证据口径: 库主已登录账号页实测（loomy.xunfei.cn/profile/usage 积分明细 9 笔 + 购买积分页）；**未见任何「每日签到 2,000」入口或到账记录**，每日池实测为 1,000 上限，故此前口述的「注册永久 12,000 + 每日签到 2,000」已按账户证据修正
 - **待补邀请链接** · 邀请返积分
-    - 以下条目官方已有邀请奖励，尚未填入库主邀请链接：智谱 BigModel、硅基流动、腾讯 WorkBuddy（500 积分/人）、Trae CN（双方各 500 积分）、小米 MiMo（双方各 ¥10）、Novita AI（双向各 $10）
+    - 以下条目官方已有邀请奖励，尚未填入库主邀请链接：智谱 BigModel、硅基流动、Trae CN（双方各 500 积分）、小米 MiMo（双方各 ¥10）、Novita AI（双向各 $10）
     - 证据口径: 见各条目 restrictions 列
 <!-- MANUAL-END -->
 
@@ -36,7 +39,7 @@ _2026-12-26 自动重建 · 数据定义于 [`data/offers.yml`](data/offers.yml)
 
 | # | 厂商 | 国家/开源/评分 | 类型 | 较昨日 | 免费内容（模型） | 持续价值(USD/月) | 一次性价值(USD) | 注册方式 | 限制条件 | 有效期 | 官方验证 | 第三方验证 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [腾讯 WorkBuddy 国内版（workbuddy.cn）](https://www.workbuddy.cn) | 中国 · 闭源 | 签到积分 | 无变化 | ✅ 签到积分：签到 100 点/日 + 注册赠 2,100 点 + 500 点/月｜模型：DeepSeek, GLM, MiniMax, 混元 Hy（限免）等国内池 | $**105/月**<br>_(500 月包+100×30 签到) × $0.03/点 · 注册赠 2,100 点 × $0.03/点_ ⏳ | $**63** | workbuddy.cn / codebuddy.cn 手机号或微信注册；与 CodeBuddy 同账号积分共享 | 积分制用量单位；付费标准 ¥99/高级 ¥199/旗舰 ¥999 每月；两站（cn/ai）签到与额度为独立体系；师生认证 +1000、邀请 500/人 | 长期有效 | ✅ [www.workbuddy.cn](https://www.workbuddy.cn/docs/workbuddy/Pricing)<br>✅ [cloud.tencent.com](https://cloud.tencent.com/document/product/1749/126592) | 📄 [developer.cloud.tencent.com](https://developer.cloud.tencent.com/article/2758098)<br>📄 [m.toutiao.com](http://m.toutiao.com/group/7696519348311065151/) |
+| 1 | [腾讯 WorkBuddy 国内版（workbuddy.cn）](https://www.workbuddy.cn) | 中国 · 闭源 | 签到积分 | 官方信源 2→3 | ✅ 签到积分：签到 100 点/日 + 注册赠 2,100 点 + 500 点/月｜模型：DeepSeek, GLM, MiniMax, 混元 Hy（限免）等国内池 | $**105/月**<br>_(500 月包+100×30 签到) × $0.03/点 · 注册赠 2,100 点 × $0.03/点_ ⏳ | $**63** | workbuddy.cn / codebuddy.cn 手机号或微信注册；与 CodeBuddy 同账号积分共享 | 积分制用量单位；付费标准 ¥99/高级 ¥199/旗舰 ¥999 每月；两站（cn/ai）签到与额度为独立体系；师生认证 +1000、邀请最高 650/人、受邀注册得 2,000 | 长期有效 | ✅ [www.workbuddy.cn](https://www.workbuddy.cn/docs/workbuddy/Pricing)<br>✅ [www.workbuddy.cn](https://www.workbuddy.cn/events/invitee/)<br>✅ [cloud.tencent.com](https://cloud.tencent.com/document/product/1749/126592) | 📄 [developer.cloud.tencent.com](https://developer.cloud.tencent.com/article/2758098)<br>📄 [m.toutiao.com](http://m.toutiao.com/group/7696519348311065151/) |
 | 2 | [Modal](https://modal.com) | 美国 · 平台型 | 免费层 | 无变化 | 🆓 免费层：限速免费（量级未公布）｜模型：自托管任意开源模型（BYO image，如 vLLM） | $**30/月**<br>_人工指定_ ⏳ | — | GitHub/Google 一键注册，Starter 档自动享每月 $30 算力金 | $30/月按秒计费，月底清零不结转；无月费、无需信用卡 | 长期有效 | ✅ [modal.com](https://modal.com/pricing) | —（本会话未直接读到第三方源） |
 | 3 | [Trae CN（字节，AI IDE 国内版）](https://www.trae.cn) | 中国 · 闭源 | 签到积分 | 无变化 | ✅ 签到积分：签到 100 点/日 + 注册赠 4,000 点 + 500 点/月｜模型：豆包 Seed 系（Seed-Code/2.1-Pro）, DeepSeek-V4.1, GLM-5.3, Kimi-K3, Qwen3.8, MiniMax-M3 等国产池 | $**24.5/月**<br>_(500 月包+100×30 签到) × $0.007/点 · 注册赠 4,000 点 × $0.007/点_ ⏳ 🔒 | $**28** | trae.cn 手机号注册下载，不支持国际版账号登录 | 2026-08 起从速通次数制改积分制（非无限量）；500 积分/月为登录当月**自动到账**、月底失效不滚存；每日签到为独立手动机制；免费档高峰排队、云任务并行 2；Seed-… | 长期有效 | ✅ [www.trae.cn](https://www.trae.cn/pricing)<br>✅ [docs.trae.cn](https://docs.trae.cn/ide_plans-and-billing)<br>✅ [docs.trae.cn](https://docs.trae.cn/ide_models) | 📄 [forum.trae.cn](https://forum.trae.cn/t/topic/15410)<br>📄 [forum.trae.cn](https://forum.trae.cn/t/topic/182787) |
 | 4 | [智谱 AI BigModel（国内开放平台）](https://open.bigmodel.cn) | 中国 · 部分开源 · GLM-5.3 45 | 一次性赠送 | 无变化 | 💪 一次性赠送：注册赠 200,000,000 tokens/月 + 注册赠 20,000,000 tokens｜模型：glm-4.7-flash 等 8 款 Flash 系永久免费, glm-4-air, glm-5 全家 | $**22/月**<br>_人工指定 · 注册赠 20,000,000 tokens × $0.11/1M_ ⏳ | $**2.2** | 手机号注册即得赠包；实名认证后追加至约 2500 万 | 赠包分 3 个资源包、约 90 天有效（官方未写死，以控制台财务→资源包为准）；免费 Flash 模型并发 1；与国际 Z.ai 账号/余额完全独立不互通 | 长期有效 | ✅ [www.bigmodel.cn](https://www.bigmodel.cn/glm-coding)<br>✅ [docs.bigmodel.cn](https://docs.bigmodel.cn/cn/update/promotion) | 📄 [www.3520.net](https://www.3520.net/free-cargo/17779.html)<br>📄 [post.m.smzdm.com](https://post.m.smzdm.com/p/a6zd85dn/) |
