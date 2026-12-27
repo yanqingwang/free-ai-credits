@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:56:42.056934+00:00",
+  "generated_at": "2026-12-27T07:57:10.571261+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -42,7 +42,9 @@
       "third_sources": 2,
       "stale": true,
       "bad_links": [],
-      "locked": [],
+      "locked": [
+        "website:https://www.trae.cn"
+      ],
       "snapshot": {
         "type": "签到积分",
         "models": [
@@ -76,7 +78,9 @@
       "official_sources": 2,
       "third_sources": 0,
       "stale": false,
-      "bad_links": [],
+      "bad_links": [
+        "website:https://loomy.xunfei.cn (HTTP NO)"
+      ],
       "locked": [],
       "snapshot": {
         "type": "签到积分",
@@ -404,8 +408,7 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com",
-        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
+        "website:https://console.scaleway.com"
       ],
       "snapshot": {
         "type": "免费层",
@@ -987,7 +990,9 @@
       "official_sources": 1,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [],
+      "bad_links": [
+        "docs:https://www.volcengine.com/docs/82379/1465347 (HTTP NO)"
+      ],
       "locked": [],
       "snapshot": {
         "type": "一次性赠送",
@@ -1383,7 +1388,9 @@
       "official_sources": 1,
       "third_sources": 0,
       "stale": true,
-      "bad_links": [],
+      "bad_links": [
+        "docs:https://platform.stepfun.com/docs/zh/guides/pricing/details (HTTP NO)"
+      ],
       "locked": [],
       "snapshot": {
         "type": "限时活动",
@@ -1922,7 +1929,7 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-26T07:56:42.053954+00:00",
+    "generated_at": "2026-12-27T07:57:10.565915+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
@@ -1948,7 +1955,9 @@
       "loomy-xunfei": {
         "dead_links": [],
         "blocked_links": [],
-        "unknown_links": [],
+        "unknown_links": [
+          "verify_url:https://loomy.xunfei.cn (unreachable from CI)"
+        ],
         "kind": "offer"
       }
     }
