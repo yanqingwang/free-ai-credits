@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:57:10.571261+00:00",
+  "generated_at": "2026-12-28T08:58:35.412895+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -78,9 +78,7 @@
       "official_sources": 2,
       "third_sources": 0,
       "stale": false,
-      "bad_links": [
-        "website:https://loomy.xunfei.cn (HTTP NO)"
-      ],
+      "bad_links": [],
       "locked": [],
       "snapshot": {
         "type": "签到积分",
@@ -408,7 +406,8 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com"
+        "website:https://console.scaleway.com",
+        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
       ],
       "snapshot": {
         "type": "免费层",
@@ -1388,9 +1387,7 @@
       "official_sources": 1,
       "third_sources": 0,
       "stale": true,
-      "bad_links": [
-        "docs:https://platform.stepfun.com/docs/zh/guides/pricing/details (HTTP NO)"
-      ],
+      "bad_links": [],
       "locked": [],
       "snapshot": {
         "type": "限时活动",
@@ -1929,7 +1926,7 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-27T07:57:10.565915+00:00",
+    "generated_at": "2026-12-28T08:58:35.409688+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
