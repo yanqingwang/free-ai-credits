@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:58:35.412895+00:00",
+  "generated_at": "2026-12-29T08:56:01.045645+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -406,8 +406,7 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com",
-        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
+        "website:https://console.scaleway.com"
       ],
       "snapshot": {
         "type": "免费层",
@@ -897,7 +896,9 @@
       "official_sources": 4,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [],
+      "bad_links": [
+        "docs:https://docs.qoder.com/zh/account/pricing (HTTP NO)"
+      ],
       "locked": [],
       "snapshot": {
         "type": "签到积分",
@@ -989,9 +990,7 @@
       "official_sources": 1,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [
-        "docs:https://www.volcengine.com/docs/82379/1465347 (HTTP NO)"
-      ],
+      "bad_links": [],
       "locked": [],
       "snapshot": {
         "type": "一次性赠送",
@@ -1926,7 +1925,7 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-28T08:58:35.409688+00:00",
+    "generated_at": "2026-12-29T08:56:01.036813+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
@@ -1952,9 +1951,7 @@
       "loomy-xunfei": {
         "dead_links": [],
         "blocked_links": [],
-        "unknown_links": [
-          "verify_url:https://loomy.xunfei.cn (unreachable from CI)"
-        ],
+        "unknown_links": [],
         "kind": "offer"
       }
     }
