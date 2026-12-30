@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:56:01.045645+00:00",
+  "generated_at": "2026-12-30T08:47:35.599830+00:00",
   "offers": {
     "workbuddy-cn": {
       "provider": "腾讯 WorkBuddy 国内版（workbuddy.cn）",
@@ -109,10 +109,7 @@
       "third_sources": 0,
       "stale": true,
       "bad_links": [],
-      "locked": [
-        "website:https://www.xiaohuanxiong.com",
-        "docs:https://www.xiaohuanxiong.com/pricing"
-      ],
+      "locked": [],
       "snapshot": {
         "type": "签到积分",
         "models": [
@@ -406,7 +403,8 @@
       "stale": true,
       "bad_links": [],
       "locked": [
-        "website:https://console.scaleway.com"
+        "website:https://console.scaleway.com",
+        "docs:https://www.scaleway.com/en/docs/generative-apis/faq/"
       ],
       "snapshot": {
         "type": "免费层",
@@ -896,9 +894,7 @@
       "official_sources": 4,
       "third_sources": 1,
       "stale": true,
-      "bad_links": [
-        "docs:https://docs.qoder.com/zh/account/pricing (HTTP NO)"
-      ],
+      "bad_links": [],
       "locked": [],
       "snapshot": {
         "type": "签到积分",
@@ -1925,14 +1921,11 @@
     }
   },
   "manual": {
-    "generated_at": "2026-12-29T08:56:01.036813+00:00",
+    "generated_at": "2026-12-30T08:47:35.595270+00:00",
     "items": {
       "raccoon-xiaohuanxiong": {
         "dead_links": [],
-        "blocked_links": [
-          "verify_url:https://xiaohuanxiong.com/en/events/refer (HTTP 403, needs a browser)",
-          "invite_url:https://xiaohuanxiong.com/en/events/refer?code=40a68f44e06145eb8aa20a546c54eaa5 (HTTP 403, needs a browser)"
-        ],
+        "blocked_links": [],
         "unknown_links": [],
         "kind": "referral"
       },
