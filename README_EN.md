@@ -7,7 +7,7 @@
 <!-- MANUAL-START -->
 ## 🤝 Manually curated: referral links and account-observed grants
 
-_2027-01-01 · [`data/manual.yml`](data/manual.yml)_
+_2027-01-02 · [`data/manual.yml`](data/manual.yml)_
 
 Owner-maintained entries (not scrapeable from public static pages). The daily scan probes every link here and flags dead ones with ⚠️; `data/manual.yml` is the source.
 
@@ -35,7 +35,7 @@ Owner-maintained entries (not scrapeable from public static pages). The daily sc
 ## 🏆 Free-token rankings (recurring value first)
 
 <!-- AUTO-TABLE-START -->
-_2027-01-01 auto-rebuilt · source of truth in [`data/offers.yml`](data/offers.yml)_ · 🤝 = owner-verified from a browser or logged-in account page; those rows are pinned to the top, still value-ordered inside the group
+_2027-01-02 auto-rebuilt · source of truth in [`data/offers.yml`](data/offers.yml)_ · 🤝 = owner-verified from a browser or logged-in account page; those rows are pinned to the top, still value-ordered inside the group
 
 | # | Provider | Country/OSS/Score | Type | vs yesterday | Free content (models) | Recurring value (USD/mo) | One-time value (USD) | Signup | Restrictions | Validity | Official sources | Third-party sources |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

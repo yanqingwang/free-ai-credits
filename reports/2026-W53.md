@@ -1,6 +1,6 @@
 # Free AI Credits Snapshot · 免费额度快照
 
-**Generated: 2027-01-01 (UTC)**
+**Generated: 2027-01-02 (UTC)**
 
 Source of truth: `data/offers.yml` (liveness probe + valuation re-rank). Always confirm on official consoles.
 
@@ -147,6 +147,6 @@ Source of truth: `data/offers.yml` (liveness probe + valuation re-rank). Always 
 - 🚫 [千问办公 QwenWork（阿里）] docs:https://qwenwork.alibaba.com (HTTP NO)
 - 🔒 [Trae CN（字节，AI IDE 国内版）] website:https://www.trae.cn（403：需登录/反爬，非死链）
 - 🔒 [Scaleway Generative APIs] website:https://console.scaleway.com（403：需登录/反爬，非死链）
+- 🔒 [Scaleway Generative APIs] docs:https://www.scaleway.com/en/docs/generative-apis/faq/（403：需登录/反爬，非死链）
 - 🔒 [Perplexity] website:https://www.perplexity.ai（403：需登录/反爬，非死链）
-- 🔒 [Poe (Quora)] website:https://poe.com（403：需登录/反爬，非死链）
 - 🔒 [Poe (Quora)] docs:https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs（403：需登录/反爬，非死链）
